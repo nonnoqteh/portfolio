@@ -1,0 +1,16 @@
+{
+  "name": "portfolio",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-09-09",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  }
+  // To enable the global shared League across all visitors:
+  // 1. Run: npx --yes wrangler@4 kv namespace create LEAGUE
+  // 2. Uncomment kv_namespaces below and replace YOUR_KV_ID with the returned id:
+  // ,
+  // "kv_namespaces": [
+  //   { "binding": "LEAGUE", "id": "YOUR_KV_ID" }
+  // ]
+}
